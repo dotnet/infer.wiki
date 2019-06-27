@@ -31,7 +31,7 @@ Here's a list of ideas for potential Infer.NET tasks. If you want to contribute 
 * **Compare same model in different prob.prog systems**
   * Reproduce the [papers](https://dotnet.github.io/infer/papers.html) that already compared to Infer.NET
   * Implement Infer.NET Learners in other systems
-    *  E.g. is Edward is faster at Matchbox than Infer.NET?
+    *  E.g. is Edward faster at Matchbox than Infer.NET?
   * Perhaps implement a converter from Infer.NET model description to other systems
   * See [http://forestdb.org/](http://forestdb.org), [http://mldata.io](http://mldata.io), [http://openml.org](http://openml.org)
     * [https://openreview.net/forum?id=HJeRm3Aqt7](https://openreview.net/forum?id=HJeRm3Aqt7)
