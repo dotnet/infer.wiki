@@ -27,3 +27,13 @@ Here's a list of ideas for potential Infer.NET tasks. If you want to contribute 
   * ["Variational Inference for Heteroscedastic and Longitudinal Regression Models"](https://opus.lib.uts.edu.au/handle/10453/38942) (semiparametric regression)
   * [Fast Approximate Inference for Longitudinal and Multilevel Data Analysis](https://opus.lib.uts.edu.au/bitstream/10453/52389/2/02whole.pdf) (semiparametric mixed regression)
   * ["Semiparametric Regression Analysis via Infer.NET"](http://www.maths.usyd.edu.au/u/jormerod/JTOpapers/LutsWangOrmerodWand.pdf)
+
+* **Compare same model in different prob.prog systems**
+  * Reproduce the [papers](https://dotnet.github.io/infer/papers.html) that already compared to Infer.NET
+  * Implement Infer.NET Learners in other systems
+    *  E.g. is Edward is faster at Matchbox than Infer.NET?
+  * Perhaps implement a converter from Infer.NET model description to other systems
+  * See [http://forestdb.org/](http://forestdb.org), [http://mldata.io](http://mldata.io), [http://openml.org](http://openml.org)
+    * [https://openreview.net/forum?id=HJeRm3Aqt7](https://openreview.net/forum?id=HJeRm3Aqt7)
+    * Mlcomp (now dead) [http://hunch.net/?p=1309](http://hunch.net/?p=1309)
+    * See PPAML Challenge problems: [https://github.com/krlu/ppaml-cp7](https://github.com/krlu/ppaml-cp7)
