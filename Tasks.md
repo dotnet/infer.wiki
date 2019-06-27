@@ -36,4 +36,4 @@ Here's a list of ideas for potential Infer.NET tasks. If you want to contribute 
   * See [http://forestdb.org/](http://forestdb.org), [http://mldata.io](http://mldata.io), [http://openml.org](http://openml.org)
     * [https://openreview.net/forum?id=HJeRm3Aqt7](https://openreview.net/forum?id=HJeRm3Aqt7)
     * Mlcomp (now dead) [http://hunch.net/?p=1309](http://hunch.net/?p=1309)
-    * See PPAML Challenge problems: [https://github.com/krlu/ppaml-cp7](https://github.com/krlu/ppaml-cp7)
+  * See PPAML Challenge problems: [https://github.com/krlu/ppaml-cp7](https://github.com/krlu/ppaml-cp7)
