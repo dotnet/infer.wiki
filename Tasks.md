@@ -21,3 +21,9 @@ Here's a list of ideas for potential Infer.NET tasks. If you want to contribute 
 * **Implement papers via Infer.NET**. In each case, check that inference recovers true parameters on data sampled from the model.
   * Rank aggregation model (see Prototypes/Ordering).  Data is available.
   * Anomaly detection
+  * Correlated Topic Model (see [forum](http://social.microsoft.com/Forums/en-US/b4b52999-bce4-4053-8a2a-6b11d8b89d4d/extending-lda?forum=infer.net)and [blog](https://dotnet.github.io/infer/userguide/The%20softmax%20factor.html))
+  * "A new look at state-space models for neural data"
+  * "Gaussian process regression with Student-t likelihood"
+  * "Variational Inference for Heteroscedastic and Longitudinal Regression Models" (semiparametric regression)
+  * Fast Approximate Inference for Longitudinal and Multilevel Data Analysis (semiparametric mixed regression)
+  * "Semiparametric Regression Analysis via Infer.NET"
