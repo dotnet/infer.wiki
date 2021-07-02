@@ -23,7 +23,7 @@ Here's a list of ideas for potential Infer.NET tasks. If you want to contribute 
   * Anomaly detection
   * Correlated Topic Model (see [forum](http://social.microsoft.com/Forums/en-US/b4b52999-bce4-4053-8a2a-6b11d8b89d4d/extending-lda?forum=infer.net) and [blog](https://dotnet.github.io/infer/userguide/The%20softmax%20factor.html))
   * ["A new look at state-space models for neural data"](http://www.stat.columbia.edu/~liam/research/pubs/jcns-state-space-review.pdf)
-  * ["Gaussian process regression with Student-t likelihood"](http://academic.research.microsoft.com/Paper/6478659.aspx)
+  * ["Robust Gaussian process regression with a Student-t likelihood"](http://www.jmlr.org/papers/volume12/jylanki11a/jylanki11a.pdf)
   * ["Variational Inference for Heteroscedastic and Longitudinal Regression Models"](https://opus.lib.uts.edu.au/handle/10453/38942) (semiparametric regression)
   * [Fast Approximate Inference for Longitudinal and Multilevel Data Analysis](https://opus.lib.uts.edu.au/bitstream/10453/52389/2/02whole.pdf) (semiparametric mixed regression)
   * ["Semiparametric Regression Analysis via Infer.NET"](http://www.maths.usyd.edu.au/u/jormerod/JTOpapers/LutsWangOrmerodWand.pdf)
